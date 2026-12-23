@@ -1,4 +1,4 @@
----
+﻿---
 name: ai-drama-advisor
 description: >
   AI 漫剧行业的实时情报前置技能（ai-drama-producer 的可选顾问）。负责采集并维护六类
@@ -7,6 +7,7 @@ description: >
   项目工作区 91_知识库/，并维护 INDEX。当用户问平台政策、分成激励、题材热度、模型能力文档、
   切镜词表、画风趋势、赛事活动，或 producer 报"信息缺口需顾问补齐"时使用。
 version: 1.0.0
+source: https://github.com/Tamiandy/ai-drama-advisor
 ---
 
 # AI 漫剧顾问 Skill（实时情报前置 · 可选）
